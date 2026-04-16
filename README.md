@@ -11,6 +11,14 @@ This project is intended as a **classroom demonstration of an automated grading 
 
 ---
 
+## Setup Note
+This project is designed to work with **GitHub Classroom repositories inside a GitHub Organization**.
+
+- Student repositories are expected to be created under a shared organization
+- While an organization is not strictly required for the Python code to run locally, it is required for the intended classroom workflow and GitHub Classroom integration
+
+---
+
 ## Features
 - GitHub repository integration for student submissions
 - Automated grading system based on predefined checks
