@@ -2,6 +2,7 @@
 
 # Use sqlite and name the file db.py
 # Name the database codeflow.db 
+# SQLite app 
 
 # init_db() - create tables 
 # save_submission(student_name, assignment_name, file_path) - insert submission row
